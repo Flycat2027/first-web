@@ -3,29 +3,408 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>我的第一个网页</title>
+  <title>会飞的猫🐱学习主页</title>
   <style>
-    body {
-      font-family: sans-serif;
-      background: #f0f7ff;
-      text-align: center;
-      padding: 60px 20px;
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
     }
-    h1 { color: #1f6feb; }
-    button {
-      padding: 10px 20px;
-      font-size: 16px;
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Microsoft YaHei", sans-serif;
+      background: #f4f8ff;
+      color: #1f2937;
+      line-height: 1.6;
+    }
+
+    /* 顶部导航 */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(8px);
+      box-shadow: 0 2px 12px rgba(31, 111, 235, 0.12);
+    }
+
+    .nav {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: bold;
+      color: #1f6feb;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #374151;
+      margin-left: 20px;
+      font-size: 15px;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: #1f6feb;
+    }
+
+    /* 首屏 */
+    .hero {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 80px 24px 60px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      margin-bottom: 18px;
+      color: #111827;
+    }
+
+    .hero p {
+      font-size: 18px;
+      color: #4b5563;
+      max-width: 680px;
+      margin: 0 auto 30px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    button,
+    .btn {
+      padding: 12px 26px;
       border: none;
-      border-radius: 8px;
+      border-radius: 10px;
+      font-size: 16px;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+      transition: transform 0.15s, box-shadow 0.15s;
+    }
+
+    .btn-primary {
       background: #1f6feb;
       color: white;
+    }
+
+    .btn-secondary {
+      background: white;
+      color: #1f6feb;
+      border: 1px solid #1f6feb;
+    }
+
+    button:hover,
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(31, 111, 235, 0.25);
+    }
+
+    /* 通用区块 */
+    section {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 50px 24px;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 30px;
+      margin-bottom: 36px;
+      color: #111827;
+    }
+
+    /* 统计卡片 */
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .stat-card {
+      background: white;
+      padding: 28px 20px;
+      border-radius: 16px;
+      text-align: center;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+    }
+
+    .stat-card .num {
+      font-size: 34px;
+      font-weight: bold;
+      color: #1f6feb;
+    }
+
+    .stat-card .label {
+      margin-top: 6px;
+      color: #6b7280;
+    }
+
+    /* 项目卡片 */
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+
+    .project-card {
+      background: white;
+      border-radius: 16px;
+      padding: 26px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .project-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 28px rgba(31, 111, 235, 0.16);
+    }
+
+    .project-card h3 {
+      margin-bottom: 12px;
+      color: #111827;
+    }
+
+    .project-card p {
+      color: #6b7280;
+      margin-bottom: 16px;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tag {
+      background: #e8f1ff;
+      color: #1f6feb;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 13px;
+    }
+
+    /* 互动区域 */
+    .interactive {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+
+    .panel {
+      background: white;
+      padding: 28px;
+      border-radius: 16px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+    }
+
+    .panel h3 {
+      margin-bottom: 18px;
+    }
+
+    .todo-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 0;
+      border-bottom: 1px solid #eef2f7;
       cursor: pointer;
+    }
+
+    .todo-item:last-child {
+      border-bottom: none;
+    }
+
+    .todo-item.done span {
+      text-decoration: line-through;
+      color: #9ca3af;
+    }
+
+    .counter-area {
+      text-align: center;
+    }
+
+    .counter-value {
+      font-size: 44px;
+      font-weight: bold;
+      color: #1f6feb;
+      margin: 10px 0 20px;
+    }
+
+    .counter-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn-small {
+      padding: 9px 18px;
+      font-size: 15px;
+    }
+
+    /* 页脚 */
+    footer {
+      background: #111827;
+      color: #d1d5db;
+      text-align: center;
+      padding: 30px 20px;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 640px) {
+      .hero h1 {
+        font-size: 30px;
+      }
+
+      nav a {
+        margin-left: 12px;
+        font-size: 14px;
+      }
     }
   </style>
 </head>
 <body>
-  <h1>你好，GitHub！</h1>
-  <p>这是我用 VS Code 做的第一个测试网页。</p>
-  <button onclick="alert('网页运行成功！')">点我测试</button>
+  <header>
+    <div class="nav">
+      <div class="logo">会飞的猫🐱学习主页</div>
+      <nav>
+        <a href="#home">首页</a>
+        <a href="#stats">数据</a>
+        <a href="#projects">项目</a>
+        <a href="#interactive">互动</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="home">
+    <h1>欢迎来到会飞的猫🐱的网页</h1>
+    <p>这是我用 VS Code、GitHub Desktop 和 GitHub Pages 完成的测试页面。从写代码到上线，完整跑一遍。</p>
+    <div class="hero-buttons">
+      <a href="#projects" class="btn btn-primary">查看项目</a>
+      <button class="btn-secondary" onclick="alert('网页运行成功！继续加油')">点我测试</button>
+    </div>
+  </section>
+
+  <section id="stats">
+    <h2 class="section-title">学习数据</h2>
+    <div class="stats">
+      <div class="stat-card">
+        <div class="num">1</div>
+        <div class="label">完成网页</div>
+      </div>
+      <div class="stat-card">
+        <div class="num">4</div>
+        <div class="label">掌握流程</div>
+      </div>
+      <div class="stat-card">
+        <div class="num">7</div>
+        <div class="label">练习天数</div>
+      </div>
+      <div class="stat-card">
+        <div class="num">∞</div>
+        <div class="label">继续探索</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2 class="section-title">我的项目</h2>
+    <div class="projects">
+      <div class="project-card">
+        <h3>第一个测试网页</h3>
+        <p>学习 HTML 结构，完成标题、段落和按钮的基本使用。</p>
+        <div class="tags">
+          <span class="tag">HTML</span>
+          <span class="tag">入门</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <h3>页面样式优化</h3>
+        <p>使用 CSS 增加卡片、导航、配色和手机端适配。</p>
+        <div class="tags">
+          <span class="tag">CSS</span>
+          <span class="tag">响应式</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <h3>上线发布</h3>
+        <p>通过 Commit、Push 和 GitHub Pages，让网页可以被访问。</p>
+        <div class="tags">
+          <span class="tag">Git</span>
+          <span class="tag">GitHub</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="interactive">
+    <h2 class="section-title">互动小测试</h2>
+    <div class="interactive">
+      <div class="panel">
+        <h3>今日待办</h3>
+        <div class="todo-item" onclick="this.classList.toggle('done')">
+          <input type="checkbox">
+          <span>写一个 index.html</span>
+        </div>
+        <div class="todo-item" onclick="this.classList.toggle('done')">
+          <input type="checkbox">
+          <span>本地预览并检查效果</span>
+        </div>
+        <div class="todo-item" onclick="this.classList.toggle('done')">
+          <input type="checkbox">
+          <span>Commit 并 Push 到 GitHub</span>
+        </div>
+      </div>
+
+      <div class="panel counter-area">
+        <h3>计数器</h3>
+        <div class="counter-value" id="counter">0</div>
+        <div class="counter-buttons">
+          <button class="btn-small btn-primary" onclick="changeCounter(1)">+1</button>
+          <button class="btn-small btn-secondary" onclick="changeCounter(-1)">-1</button>
+          <button class="btn-small btn-secondary" onclick="resetCounter()">归零</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 我的学习主页 · 用 VS Code 制作，发布于 GitHub Pages</p>
+  </footer>
+
+  <script>
+    let count = 0;
+
+    function changeCounter(step) {
+      count += step;
+      document.getElementById("counter").textContent = count;
+    }
+
+    function resetCounter() {
+      count = 0;
+      document.getElementById("counter").textContent = count;
+    }
+  </script>
 </body>
 </html>
