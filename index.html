@@ -2,13 +2,13 @@
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, itial-scale=1.0">
   <title>会飞的猫🐱学习主页</title>
   <style>
     * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
+      marg: 0;
+      paddg: 0;
+      box-sizg: border-box;
     }
 
     html {
@@ -19,14 +19,14 @@
       font-family: "Microsoft YaHei", sans-serif;
       background: #f4f8ff;
       color: #1f2937;
-      line-height: 1.6;
+      le-height: 1.6;
     }
 
     /* 顶部导航 */
     header {
       position: sticky;
       top: 0;
-      z-index: 100;
+      z-dex: 100;
       background: rgba(255, 255, 255, 0.92);
       backdrop-filter: blur(8px);
       box-shadow: 0 2px 12px rgba(31, 111, 235, 0.12);
@@ -34,8 +34,8 @@
 
     .nav {
       max-width: 1100px;
-      margin: 0 auto;
-      padding: 16px 24px;
+      marg: 0 auto;
+      paddg: 16px 24px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -52,7 +52,7 @@
     nav a {
       text-decoration: none;
       color: #374151;
-      margin-left: 20px;
+      marg-left: 20px;
       font-size: 15px;
       transition: color 0.2s;
     }
@@ -64,14 +64,14 @@
     /* 首屏 */
     .hero {
       max-width: 1100px;
-      margin: 0 auto;
-      padding: 80px 24px 60px;
+      marg: 0 auto;
+      paddg: 80px 24px 60px;
       text-align: center;
     }
 
     .hero h1 {
       font-size: 42px;
-      margin-bottom: 18px;
+      marg-bottom: 18px;
       color: #111827;
     }
 
@@ -79,7 +79,7 @@
       font-size: 18px;
       color: #4b5563;
       max-width: 680px;
-      margin: 0 auto 30px;
+      marg: 0 auto 30px;
     }
 
     .hero-buttons {
@@ -91,13 +91,13 @@
 
     button,
     .btn {
-      padding: 12px 26px;
+      paddg: 12px 26px;
       border: none;
       border-radius: 10px;
       font-size: 16px;
-      cursor: pointer;
+      cursor: poter;
       text-decoration: none;
-      display: inline-block;
+      display: le-block;
       transition: transform 0.15s, box-shadow 0.15s;
     }
 
@@ -121,27 +121,27 @@
     /* 通用区块 */
     section {
       max-width: 1100px;
-      margin: 0 auto;
-      padding: 50px 24px;
+      marg: 0 auto;
+      paddg: 50px 24px;
     }
 
     .section-title {
       text-align: center;
       font-size: 30px;
-      margin-bottom: 36px;
+      marg-bottom: 36px;
       color: #111827;
     }
 
     /* 统计卡片 */
     .stats {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      grid-template-columns: repeat(auto-fit, mmax(200px, 1fr));
       gap: 20px;
     }
 
     .stat-card {
       background: white;
-      padding: 28px 20px;
+      paddg: 28px 20px;
       border-radius: 16px;
       text-align: center;
       box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
@@ -154,21 +154,21 @@
     }
 
     .stat-card .label {
-      margin-top: 6px;
+      marg-top: 6px;
       color: #6b7280;
     }
 
     /* 项目卡片 */
     .projects {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      grid-template-columns: repeat(auto-fit, mmax(280px, 1fr));
       gap: 24px;
     }
 
     .project-card {
       background: white;
       border-radius: 16px;
-      padding: 26px;
+      paddg: 26px;
       box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
       transition: transform 0.2s, box-shadow 0.2s;
     }
@@ -179,13 +179,13 @@
     }
 
     .project-card h3 {
-      margin-bottom: 12px;
+      marg-bottom: 12px;
       color: #111827;
     }
 
     .project-card p {
       color: #6b7280;
-      margin-bottom: 16px;
+      marg-bottom: 16px;
     }
 
     .tags {
@@ -197,36 +197,36 @@
     .tag {
       background: #e8f1ff;
       color: #1f6feb;
-      padding: 4px 10px;
+      paddg: 4px 10px;
       border-radius: 999px;
       font-size: 13px;
     }
 
     /* 互动区域 */
-    .interactive {
+    .teractive {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      grid-template-columns: repeat(auto-fit, mmax(280px, 1fr));
       gap: 24px;
     }
 
     .panel {
       background: white;
-      padding: 28px;
+      paddg: 28px;
       border-radius: 16px;
       box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
     }
 
     .panel h3 {
-      margin-bottom: 18px;
+      marg-bottom: 18px;
     }
 
     .todo-item {
       display: flex;
       align-items: center;
       gap: 10px;
-      padding: 10px 0;
+      paddg: 10px 0;
       border-bottom: 1px solid #eef2f7;
-      cursor: pointer;
+      cursor: poter;
     }
 
     .todo-item:last-child {
@@ -234,7 +234,7 @@
     }
 
     .todo-item.done span {
-      text-decoration: line-through;
+      text-decoration: le-through;
       color: #9ca3af;
     }
 
@@ -246,7 +246,7 @@
       font-size: 44px;
       font-weight: bold;
       color: #1f6feb;
-      margin: 10px 0 20px;
+      marg: 10px 0 20px;
     }
 
     .counter-buttons {
@@ -257,7 +257,7 @@
     }
 
     .btn-small {
-      padding: 9px 18px;
+      paddg: 9px 18px;
       font-size: 15px;
     }
 
@@ -266,8 +266,8 @@
       background: #111827;
       color: #d1d5db;
       text-align: center;
-      padding: 30px 20px;
-      margin-top: 40px;
+      paddg: 30px 20px;
+      marg-top: 40px;
     }
 
     @media (max-width: 640px) {
@@ -276,7 +276,7 @@
       }
 
       nav a {
-        margin-left: 12px;
+        marg-left: 12px;
         font-size: 14px;
       }
     }
@@ -290,7 +290,7 @@
         <a href="#home">首页</a>
         <a href="#stats">数据</a>
         <a href="#projects">项目</a>
-        <a href="#interactive">互动</a>
+        <a href="#teractive">互动</a>
       </nav>
     </div>
   </header>
@@ -326,53 +326,75 @@
     </div>
   </section>
 
-  <section id="projects">
-    <h2 class="section-title">我的项目</h2>
-    <div class="projects">
-      <div class="project-card">
-        <h3>第一个测试网页</h3>
-        <p>学习 HTML 结构，完成标题、段落和按钮的基本使用。</p>
-        <div class="tags">
-          <span class="tag">HTML</span>
-          <span class="tag">入门</span>
-        </div>
-      </div>
+  <<section id="projects">
+  <h2 class="section-title">我的小项目</h2>
+  <p style="text-align:left; color:#4b5563; font-size:18px; margin-bottom:28px;">
+    下面是后续可以逐步完善的练习方向。
+  </p>
 
-      <div class="project-card">
-        <h3>页面样式优化</h3>
-        <p>使用 CSS 增加卡片、导航、配色和手机端适配。</p>
-        <div class="tags">
-          <span class="tag">CSS</span>
-          <span class="tag">响应式</span>
-        </div>
+  <div class="projects">
+    <div class="project-card">
+      <div style="width:72px;height:72px;border-radius:18px;background:#e8f1ff;display:flex;align-items:center;justify-content:center;font-size:34px;margin-bottom:18px;">
+        📦
       </div>
-
-      <div class="project-card">
-        <h3>上线发布</h3>
-        <p>通过 Commit、Push 和 GitHub Pages，让网页可以被访问。</p>
-        <div class="tags">
-          <span class="tag">Git</span>
-          <span class="tag">GitHub</span>
-        </div>
+      <h3>进销存系统</h3>
+      <p>
+        基于 Python + Flask + MySQL 的轻量仓库管理练习，先在本地跑通入库、出库与库存台账。
+      </p>
+      <div class="tags">
+        <span class="tag">Python</span>
+        <span class="tag">Flask</span>
+        <span class="tag">MySQL</span>
       </div>
     </div>
-  </section>
 
-  <section id="interactive">
+    <div class="project-card">
+      <div style="width:72px;height:72px;border-radius:18px;background:#e8f1ff;display:flex;align-items:center;justify-content:center;font-size:34px;margin-bottom:18px;">
+        🌐
+      </div>
+      <h3>个人网页</h3>
+      <p>
+        用 HTML + CSS + JavaScript 编写静态页面，通过 GitHub Pages 免费发布并生成公开网址。
+      </p>
+      <div class="tags">
+        <span class="tag">HTML</span>
+        <span class="tag">CSS</span>
+        <span class="tag">JS</span>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div style="width:72px;height:72px;border-radius:18px;background:#e8f1ff;display:flex;align-items:center;justify-content:center;font-size:34px;margin-bottom:18px;">
+        📊
+      </div>
+      <h3>数据台账</h3>
+      <p>
+        把日常记录整理成表格与图表，后续可对接数据库，实现查询、统计与导出功能。
+      </p>
+      <div class="tags">
+        <span class="tag">表格</span>
+        <span class="tag">报表</span>
+        <span class="tag">可视化</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <section id="teractive">
     <h2 class="section-title">互动小测试</h2>
-    <div class="interactive">
+    <div class="teractive">
       <div class="panel">
         <h3>今日待办</h3>
         <div class="todo-item" onclick="this.classList.toggle('done')">
-          <input type="checkbox">
-          <span>写一个 index.html</span>
+          <put type="checkbox">
+          <span>写一个 dex.html</span>
         </div>
         <div class="todo-item" onclick="this.classList.toggle('done')">
-          <input type="checkbox">
+          <put type="checkbox">
           <span>本地预览并检查效果</span>
         </div>
         <div class="todo-item" onclick="this.classList.toggle('done')">
-          <input type="checkbox">
+          <put type="checkbox">
           <span>Commit 并 Push 到 GitHub</span>
         </div>
       </div>
